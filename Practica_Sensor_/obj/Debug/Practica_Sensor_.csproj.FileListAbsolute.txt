@@ -1,0 +1,11 @@
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\bin\Debug\Practica_Sensor_.exe.config
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\bin\Debug\Practica_Sensor_.exe
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\bin\Debug\Practica_Sensor_.pdb
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\obj\Debug\Practica_Sensor_.csproj.AssemblyReference.cache
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\obj\Debug\Practica_Sensor_.Form1.resources
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\obj\Debug\Practica_Sensor_.Properties.Resources.resources
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\obj\Debug\Practica_Sensor_.csproj.GenerateResource.cache
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\obj\Debug\Practica_Sensor_.csproj.CoreCompileInputs.cache
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\obj\Debug\Practica_Sensor_.exe
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\obj\Debug\Practica_Sensor_.pdb
+C:\Users\Sarahy Arambula\source\repos\Practica_Sensor_\obj\Debug\Practica_Sensor_.exe.config
